@@ -1,0 +1,14 @@
+.container {
+    width: 800px;
+    height: 300px;
+    border: 3px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.rickshaw{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
